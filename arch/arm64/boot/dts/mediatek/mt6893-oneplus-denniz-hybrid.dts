@@ -3125,7 +3125,6 @@
 
 	pwrap@10026000 {
 		status = "disabled";
-		compatible = "mediatek,mt6885-pwrap";
 		reg = <0x00 0x10026000 0x00 0x1000 0x00 0x10028000 0x00 0x1000>;
 		reg-names = "pwrap\0spi_mst";
 		interrupts = <0x00 0xdc 0x04>;
@@ -4476,7 +4475,6 @@
 
 	serial@11002000 {
 		status = "disabled";
-		compatible = "mediatek,mt6577-uart";
 		reg = <0x00 0x11002000 0x00 0x1000>;
 		interrupts = <0x00 0x6d 0x04>;
 		clocks = <0x3b 0x3c 0x17>;
@@ -4561,7 +4559,6 @@
 
 	mmc@11230000 {
 		status = "disabled";
-		compatible = "mediatek,mt6885-mmc";
 		reg = <0x00 0x11230000 0x00 0x1000>;
 		interrupts = <0x00 0x63 0x04>;
 		clocks = <0x75 0x75 0x75>;
@@ -5350,7 +5347,6 @@
 
 	auxadc@11001000 {
 		status = "disabled";
-		compatible = "mediatek,mt6768-auxadc";
 		reg = <0x00 0x11001000 0x00 0x1000>;
 		interrupts = <0x00 0x40 0x01>;
 		clocks = <0x3c 0x25>;
@@ -7384,7 +7380,6 @@
 
 	wifi@18000000 {
 		status = "disabled";
-		compatible = "mediatek,wifi";
 		reg = <0x00 0x18000000 0x00 0x700000>;
 		interrupts = <0x00 0x177 0x04 0x00 0x17a 0x04>;
 		memory-region = <0xb3>;
@@ -8028,7 +8023,6 @@
 
 	spmi@10027000 {
 		status = "disabled";
-		compatible = "mediatek,mt6885-pmif";
 		reg = <0x00 0x10027000 0x00 0xe00 0x00 0x10027f00 0x00 0x8c 0x00 0x10029000 0x00 0x100>;
 		reg-names = "pmif\0pmifmpu\0spmimst";
 		interrupts = <0x00 0xdd 0x04>;
